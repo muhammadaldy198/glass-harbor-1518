@@ -1,0 +1,33 @@
+/* Glass Harbor page shell: the chart fills the window, centred,
+   on the same deep-space navy the canvas paints. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #050d18;
+  min-height: 100vh;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  outline: none;
+}
+
+#game:focus-visible {
+  outline: 2px solid #6ee7d8;
+  outline-offset: 3px;
+}
